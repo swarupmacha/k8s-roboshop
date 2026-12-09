@@ -11,7 +11,7 @@ metadata:
 spec:
   replicas: 1
   selector:
-    # using these labels replica set selects the pod
+    # using these labels replicma set selects the pod
     matchLabels:
       project: roboshop
       tier: db
